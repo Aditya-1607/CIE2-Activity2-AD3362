@@ -123,6 +123,10 @@ pip install pandas scikit-learn jupyter
 
 ---
 
+[Complexiota](https://github.com/complexiota)
+
+---
+
 ## Key Takeaways
 
 - Logistic Regression is used for binary classification.
