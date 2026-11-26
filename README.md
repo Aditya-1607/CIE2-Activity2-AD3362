@@ -123,9 +123,6 @@ pip install pandas scikit-learn jupyter
 
 ---
 
-[Complexiota](https://github.com/complexiota)
-
----
 
 ## Key Takeaways
 
@@ -134,3 +131,10 @@ pip install pandas scikit-learn jupyter
 - StandardScaler standardizes the numerical input features.
 - Accuracy and the confusion matrix are used to evaluate predictions.
 - A custom employee profile can be passed to the trained model.
+
+
+---
+
+[Complexiota](https://github.com/complexiota)
+
+---
