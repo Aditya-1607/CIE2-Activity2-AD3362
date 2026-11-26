@@ -14,6 +14,7 @@ This project builds a binary classification model using selected employee inform
 
 - **File:** `employee_attrition.csv`
 - **Dataset:** IBM HR Analytics Employee Attrition
+- **Link:** (https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset/data)
 - **Target column:** `Attrition`
 - **Target values:** `Yes` and `No`, mapped to `1` and `0` respectively.
 
